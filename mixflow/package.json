@@ -24,7 +24,7 @@
     "@nx/workspace": "21.2.3",
     "@playwright/test": "^1.36.0",
     "@pmmmwh/react-refresh-webpack-plugin": "^0.5.7",
-    "@react-native-community/cli": "~15.0.1",
+    "@react-native-community/cli": "~20.0.2",
     "@react-native-community/cli-platform-android": "~15.0.1",
     "@react-native-community/cli-platform-ios": "~15.0.1",
     "@react-native/babel-preset": "~0.76.3",
